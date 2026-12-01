@@ -1,6 +1,6 @@
 # Révisions TOEIC
 
-Site de révision pour les tests du 15 oct., du 5 nov. et du 26 nov. : 775 questions tirées de 12 fiches de cours.
+Site de révision pour les tests du 15 oct., du 5 nov., du 26 nov. et du 17 déc. : 1053 questions tirées de 16 fiches de cours.
 
 **Ouvrir le site :** https://blefebvre-lfbvrr.github.io/Revion-TOEIC/
 

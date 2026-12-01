@@ -773,3 +773,281 @@ avis ; passer en revue  (→ EN)	review
 écran  (→ EN)	screen
 résumer  (→ EN)	sum up
 avoir lieu  (→ EN)	take place (took / taken)
+Formation du present perfect à la 3e personne du singulier :	has + participe passé
+Formation du present perfect continu :	have / has + been + V-ing
+Le present perfect continu insiste sur :	l'action et sa durée
+« We have gone to that trade fair ten times. » Le present perfect simple sert ici à :	quantifier l'action, faire un bilan
+« Depuis » + action toujours vraie se traduit par :	le present perfect
+« I work here for one month » signifie :	je travaille ici pendant un mois
+for s'emploie avec…	une durée
+since s'emploie avec…	un point de départ (date, heure…)
+The order ___ arrived yet.	hasn't
+I ___ lived in this house since I was a little boy.	have
+I just got a job in this city, so I ___ living here long.	haven't been
+He ___ waiting for the parcel to arrive all day.	has been
+I can't believe she ___ asked for a promotion yet.	hasn't
+We have never ___ to Tokyo.	been
+She has already ___ on a similar project.	worked
+The two companies have already ___ on their merger.	agreed
+The candidates have ___ for an interview for over an hour.	been waiting
+I have just ___ the CEO leave the building.	seen
+Have you ___ in meetings since this morning?	been sitting
+Have you ever ___ her perform live?	seen
+Mr. Sadik hasn't ___ his rental car yet.	returned
+The contractor still hasn't ___ our headquarters.	completed
+We must stay in touch while we ___ this project.	coordinate
+Mr. Yung ___ for this company for the past three years.	has worked
+My sister ___ here since she changed jobs.	has been living
+I really hope my boss ___ me when I tell him why I'm behind schedule.	believes
+The announcement has just said that our plane ___ delayed for two hours.	has been
+Quelle phrase est correcte ? (travailler dans l'IT depuis 20 ans)	He has worked in IT for 20 years.
+Quelle phrase est correcte ? (courir depuis 9 h)	They have been running since 9 o'clock.
+Quelle phrase est correcte ? (manger épicé toute sa vie)	I have eaten spicy food all my life.
+Quelle phrase est correcte ? (attendre depuis cinq minutes)	She has waited for five minutes.
+Lequel de ces mots n'est PAS associé au present perfect ?	ago
+« Amanda has been working overtime for two weeks. » signifie :	Amanda fait des heures sup. depuis deux semaines (et continue).
+« We have just spoken to a reporter. » se traduit par :	Nous venons de parler à un journaliste.
+How long ___ you lived here?	have
+The monument has stood here ___ over a century.	for
+That car has been in front of the door ___ yesterday.	since
+Formation du prétérit continu avec they :	were + V-ing
+Formation du past perfect :	had + participe passé
+Formation du past perfect continu :	had + been + V-ing
+Question au prétérit : ___ they arrive in the morning?	Did
+Négation au prétérit : They ___ come.	didn't
+« He had gone by the time I arrived. » se traduit par :	Il était parti quand je suis arrivé.
+Unfortunately, the order ___ arrive last week.	didn't
+When the delegates arrived, there ___ nobody to greet them.	was
+By the time I arrived at the office, I ___ received over a hundred e-mails.	had
+We ___ calling the shipping company when the doorbell rang.	were
+___ you go to the conference last month?	Did
+Le prétérit continu décrit :	une toile de fond, une action en cours dans le passé
+Le past perfect décrit :	le passé d'une autre action passée
+Mot associé au prétérit continu :	while
+« I lived here for ten years. » signifie :	J'ai habité ici pendant dix ans (c'est fini).
+When we arrived, the plane ___ taken off.	had already
+When the CEO arrived, the managers had already ___ the project for three hours.	been discussing
+ago s'emploie seulement avec :	le prétérit
+« She has worked at a publisher's for five years. » signifie :	Elle y travaille depuis cinq ans.
+« She worked at a publisher's for five years. » signifie :	Elle y a travaillé pendant cinq ans (plus maintenant).
+He has worked for us since he ___ to Atlanta.	moved
+___ such a complicated question?	Have you ever seen
+She ___ working for us eight years ago.	started
+Jake and Sumi ___ each other since they were little.	have known
+Jake and Sumi have known each other since they ___ little.	were
+We ___ at the hotel two days ago.	arrived
+We ___ at the hotel.  (avec just)	have just arrived
+___ working on the report yet?	Have you finished
+Our company ___ established in 1989.	was
+Junichi ___ only three slides so far.	has prepared
+When I was in my teens long hair ___ really fashionable.	was
+Could you check if she ___ the bouquets yesterday?	finished
+She was explaining the procedure when the fire alarm ___.	rang
+He was working on the report ___ he was eating lunch.	while
+When I found the mistake in the document, it ___ printed.	had already been
+They had only ___ the building for three months when it received a design award.	been renovating
+All our branches ___ excellent sales results last year.	achieved
+Even if it rained a lot during my vacation last summer, I really ___ it.	enjoyed
+I ___ discussing the project when my phone rang.	had finished
+I had finished discussing the project when my phone ___.	rang
+When you phoned me last night I ___ hard.	was working
+While Hideo ___ an e-mail, there was a power cut.	was writing
+Who ___ the car at the time of the accident?	was driving
+The reception ___ when we finally found the venue.	had already finished
+Jan missed the meeting yesterday because nobody ___ him about it.	had told
+When the boss walked in, everyone ___ on their work.	was concentrating
+Mr. Yung ___ for this company three years ago.	worked
+My sister has lived here since she ___ her job.	lost
+By the time we got the order we ___ a letter of complaint.	had written
+I really hope my boss ___ me when I told him why I was behind schedule.	believed
+Last week our plane ___ delayed for two hours.	was
+I purchased a flat-screen television that ___ a defect a month after its warranty expired.	developed
+« The volume became so quiet… » : I was having trouble with the ___.	sound
+Quelle phrase complète la lettre avant « In fact, the technician arrived a little earlier » ?	She scheduled a repair for the following day.
+I have told all my friends about the ___ service I received.	excellent
+back up (vb)  (→ FR)	sauvegarder
+sauvegarder  (→ EN)	back up (vb)
+click (vb)  (→ FR)	cliquer
+cliquer  (→ EN)	click (vb)
+coating  (→ FR)	revêtement
+revêtement  (→ EN)	coating
+copier  (→ FR)	photocopieuse
+photocopieuse  (→ EN)	copier
+desktop  (→ FR)	ordinateur de bureau ; bureau (écran)
+ordinateur de bureau ; bureau (écran)  (→ EN)	desktop
+device  (→ FR)	appareil, dispositif
+appareil, dispositif  (→ EN)	device
+drag and drop (vb)  (→ FR)	glisser-déposer
+glisser-déposer  (→ EN)	drag and drop (vb)
+feature  (→ FR)	caractéristique, fonction
+caractéristique, fonction  (→ EN)	feature
+function  (→ FR)	fonction ; (vb) fonctionner
+fonction ; (vb) fonctionner  (→ EN)	function
+hardware  (→ FR)	matériel informatique
+matériel informatique  (→ EN)	hardware
+key  (→ FR)	touche
+touche  (→ EN)	key
+laptop  (→ FR)	ordinateur portable
+ordinateur portable  (→ EN)	laptop
+model  (→ FR)	modèle
+modèle  (→ EN)	model
+monitor  (→ FR)	moniteur (écran) ; (vb) surveiller, suivre
+moniteur (écran) ; (vb) surveiller, suivre  (→ EN)	monitor
+mouse  (→ FR)	souris
+souris  (→ EN)	mouse
+plug in (vb)  (→ FR)	brancher
+brancher  (→ EN)	plug in (vb)
+printer  (→ FR)	imprimante
+imprimante  (→ EN)	printer
+recharge (vb)  (→ FR)	recharger
+recharger  (→ EN)	recharge (vb)
+select (vb)  (→ FR)	sélectionner
+sélectionner  (→ EN)	select (vb)
+share (vb)  (→ FR)	partager
+partager  (→ EN)	share (vb)
+significant (adj)  (→ FR)	considérable
+considérable  (→ EN)	significant (adj)
+software (indénombrable)  (→ FR)	logiciel
+logiciel  (→ EN)	software (indénombrable)
+swipe (vb)  (→ FR)	faire défiler, glisser
+faire défiler, glisser  (→ EN)	swipe (vb)
+user-friendly (adj)  (→ FR)	intuitif, convivial
+intuitif, convivial  (→ EN)	user-friendly (adj)
+voicemail  (→ FR)	messagerie vocale
+messagerie vocale  (→ EN)	voicemail
+backup  (→ FR)	sauvegarde
+sauvegarde  (→ EN)	backup
+keyboard  (→ FR)	clavier
+clavier  (→ EN)	keyboard
+key in (vb)  (→ FR)	saisir (avec un clavier)
+saisir (avec un clavier)  (→ EN)	key in (vb)
+unplug (vb)  (→ FR)	débrancher
+débrancher  (→ EN)	unplug (vb)
+mouse over (vb)  (→ FR)	passer la souris sur
+passer la souris sur  (→ EN)	mouse over (vb)
+monitoring  (→ FR)	suivi, surveillance
+suivi, surveillance  (→ EN)	monitoring
+hand-held device  (→ FR)	appareil de poche, appareil portable
+appareil de poche, appareil portable  (→ EN)	hand-held device
+functional (adj)  (→ FR)	en état de marche
+en état de marche  (→ EN)	functional (adj)
+significantly (adv)  (→ FR)	considérablement
+considérablement  (→ EN)	significantly (adv)
+print shop  (→ FR)	imprimerie
+imprimerie  (→ EN)	print shop
+mousepad  (→ FR)	tapis de souris
+tapis de souris  (→ EN)	mousepad
+at, @  (→ FR)	arobase
+arobase  (→ EN)	at, @
+banner  (→ FR)	bannière
+bannière  (→ EN)	banner
+chat (vb)  (→ FR)	bavarder, discuter
+bavarder, discuter  (→ EN)	chat (vb)
+comment  (→ FR)	commentaire ; (vb) commenter
+commentaire ; (vb) commenter  (→ EN)	comment
+down (adj)  (→ FR)	en panne
+en panne  (→ EN)	down (adj)
+enter (vb)  (→ FR)	entrer, saisir
+entrer, saisir  (→ EN)	enter (vb)
+follow (vb)  (→ FR)	suivre
+suivre  (→ EN)	follow (vb)
+font  (→ FR)	police de caractères
+police de caractères  (→ EN)	font
+hyphen  (→ FR)	trait d'union
+trait d'union  (→ EN)	hyphen
+link  (→ FR)	lien
+lien  (→ EN)	link
+load (vb)  (→ FR)	charger
+charger  (→ EN)	load (vb)
+networking  (→ FR)	réseautage
+réseautage  (→ EN)	networking
+online (adv)  (→ FR)	en ligne
+en ligne  (→ EN)	online (adv)
+password  (→ FR)	mot de passe
+mot de passe  (→ EN)	password
+post  (→ FR)	message, post ; (vb) poster
+message, post ; (vb) poster  (→ EN)	post
+sign in (vb)  (→ FR)	se connecter
+se connecter  (→ EN)	sign in (vb)
+slash  (→ FR)	barre oblique
+barre oblique  (→ EN)	slash
+tweet  (→ FR)	tweet ; (vb) tweeter
+tweet ; (vb) tweeter  (→ EN)	tweet
+underscore  (→ FR)	tiret bas
+tiret bas  (→ EN)	underscore
+update  (→ FR)	mise à jour ; (vb) mettre à jour
+mise à jour ; (vb) mettre à jour  (→ EN)	update
+username  (→ FR)	identifiant, nom d'utilisateur
+identifiant, nom d'utilisateur  (→ EN)	username
+upload (vb)  (→ FR)	mettre en ligne
+mettre en ligne  (→ EN)	upload (vb)
+download (vb)  (→ FR)	télécharger
+télécharger  (→ EN)	download (vb)
+offline (adv)  (→ FR)	hors ligne
+hors ligne  (→ EN)	offline (adv)
+follower  (→ FR)	abonné(e)
+abonné(e)  (→ EN)	follower
+sign out (vb)  (→ FR)	se déconnecter
+se déconnecter  (→ EN)	sign out (vb)
+network  (→ FR)	réseau ; (vb) réseauter
+réseau ; (vb) réseauter  (→ EN)	network
+password-protected (adj)  (→ FR)	protégé par un mot de passe
+protégé par un mot de passe  (→ EN)	password-protected (adj)
+Internet service provider  (→ FR)	fournisseur d'accès Internet
+fournisseur d'accès Internet  (→ EN)	Internet service provider
+Complétez : « a laptop ___ »	computer
+Complétez : « a slide ___ »	show
+Complétez : « swipe ___ »	your finger
+Complétez : « a mouse ___ »	pad
+We need ___ new word-processing software.	some
+They have a wide ___ of laptops.	selection
+The screen is treated with a special ___ to avoid glare.	coating
+Daphne takes her ___ everywhere with her — on the bus, in the plane…	laptop
+The printer won't work if you don't ___ it in!	plug
+« tomber en panne » se dit :	go down
+« allumer » se dit :	turn on
+« se connecter à » (un réseau) se dit :	connect to
+Do not ___ this icon, otherwise your computer will shut down.	click on
+How many times did the system ___ last month?	go down
+Could you ___ the jacks for the speakers for me?	plug in
+One of the ___ on my laptop is sticking.	keys
+Technology is getting more and more ___-friendly all the time.	user
+Last time the IT technician checked, this scanner was ___ just fine.	functioning
+The metal case is ___ with a special resin to make it stronger.	coated
+This device is ___ smaller than the previous model.	significantly
+Ken was disappointed with the quality of the ___ in the new brochure.	printing
+I keep ___ but the picture doesn't move.	swiping
+Do you have a license for the ___ installed on your computers?	software
+I completely forgot that they have different ___ here in the US.	plugs
+The maintenance department has been ___ electricity usage.	monitoring
+Quel mot est indénombrable ?	software
+« matériel informatique » se dit :	hardware
+Le symbole « @ » se lit :	at
+Le symbole « - » se lit :	hyphen
+Le symbole « _ » se lit :	underscore
+Le symbole « / » se lit :	slash
+Le symbole « . » dans une adresse se lit :	dot
+« M » (majuscule) se dit :	capital m / uppercase m
+When you read a blog regularly, you ___ it.	follow
+Having a conversation online is called ___.	chatting
+You use a ___ and not your real name.	username
+The company which sells you your Internet access is your ___.	ISP
+Advertising on a website can take the form of pop-ups or a ___.	banner
+Using ___ at work is often forbidden.	social networking sites
+Do you like to ___ politics?	tweet about
+Before you ___, check you have enough memory available.	download an app
+If your blog has a lot of followers, they may ___ on it.	post a comment
+The problem with ___ is that you cannot try the clothing on.	online shopping
+Have you read what the consultant ___ about how to build your network?	posted
+You can't order these shoes without ___ in first.	signing
+I wanted to chat with you last night, but you were ___.	offline
+Rodrigo had to ___ a code to validate his online purchase.	key in
+I need to read the report you sent me, but ___ it is taking a long time.	downloading
+Many customers have been ___ on our newest product.	commenting
+We have just come up with a revolutionary ___ which will help people with color-blindness.	font
+We're hoping to create a large ___ by giving away discount coupons.	following
+Having a large ___ of business contacts is essential in my line of work.	network
+Has our software been ___ recently?	updated
+This page is taking a long time to load. A lot of people must be trying to ___ it.	access
+Is the network ___, or is it just my computer?	down
+« Enter your password » : un synonyme de enter est :	key in
